@@ -51,4 +51,4 @@ my_date = datetime.date(2026, 11, 11) # November 11, 2026 (Wednesday)
 print(f"Is {my_date} a workday? {Employee.is_workday(my_date)}")
 
 weekend_date = datetime.date(2026, 11, 15) # November 15, 2026 (Sunday)
-print(f"Is {weekend_date} a workday? {Employee.is_workday(weekend_date)}")
+print(f"Is {weekend_date} a workday? {Employee.is_workday(weekend_date)}")                               
