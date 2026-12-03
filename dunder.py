@@ -7,7 +7,7 @@ class Employee:
     # 1. __repr__ is meant for developers (for debugging). 
     # It should ideally look like the code needed to recreate the object. 
     def __repr__(self):
-        return f"Employee('{self.first}','{self.first}',{self.pay})"
+        return f"Employee('{self.first}','{self.last}',{self.pay})"
 
     # 2.__str__ is meant for the end-user (what prints when you call print()).
     def __str__(self):
